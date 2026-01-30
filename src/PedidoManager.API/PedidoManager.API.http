@@ -1,0 +1,6 @@
+@PedidoManager.API_HostAddress = http://localhost:5281
+
+GET {{PedidoManager.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/PedidoManager.API/PedidoManager.API.csproj" />
+  <Project Path="src/PedidoManager.Application/PedidoManager.Application.csproj" />
+  <Project Path="src/PedidoManager.Data/PedidoManager.Data.csproj" />
+  <Project Path="src/PedidoManager.Domain/PedidoManager.Domain.csproj" />
+  <Project Path="tests/PedidoManager.Tests.Integration/PedidoManager.Tests.Integration.csproj" />
+  <Project Path="tests/PedidoManager.Tests.Unit/PedidoManager.Tests.Unit.csproj" />
+</Solution>

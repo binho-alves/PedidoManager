@@ -1,0 +1,27 @@
+## Visual Studio 2022/2026
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.userosscache
+*.sln.docstates
+
+## .NET Core / .NET 8
+bin/
+obj/
+publish/
+
+## User-specific files
+appsettings.Development.json
+*.suo
+*.user
+*.userosscache
+
+## Logs
+logs/
+*.log
+
+## Test Results
+TestResults/
